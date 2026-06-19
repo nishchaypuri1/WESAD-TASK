@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data is large / synthetic-regenerable — keep out of git.
+data/WESAD/*/*.pkl
+
+# Virtual environment
+venv/
+
+# Outputs (regenerable)
+outputs/
+outputs_synthetic_backup/
